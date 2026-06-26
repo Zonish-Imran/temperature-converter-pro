@@ -193,14 +193,14 @@ def clear_fields():
 # Main Window
 root = tk.Tk()
 root.configure(bg="#1e1e1e")
-root.title("Temperature Converter Pro")
+root.title("Temperature Converter")
 root.geometry("500x400")
 
 
 # Heading
 heading = tk.Label(
     root,
-    text="Temperature Converter Pro",
+    text="Temperature Converter",
     font=("Arial", 18, "bold"),
     bg="#1e1e1e",
     fg="#00d4ff"
